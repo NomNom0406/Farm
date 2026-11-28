@@ -1,4 +1,4 @@
-FROM node:20-slim AS front-base
+FROM node:22-slim AS front-base
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 RUN corepack enable
@@ -7,7 +7,7 @@ COPY front /app
 WORKDIR /app
 
 FROM front-base AS front-build
-RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --no-frozen-lockfile
+RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --no-frozen-lockfile --config.dangerously-allow-all-builds=true
 RUN pnpm run build
 
 FROM nginx:1.21.0-alpine

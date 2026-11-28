@@ -31,14 +31,14 @@ CONFIG = {
 
     # --- DẠNG TCP (BTC cho host + port) ---
     # 'SYSTEM_PROTOCOL': 'forcad_tcp',
-    # 'SYSTEM_HOST': '10.10.10.10',
-    # 'SYSTEM_PORT': '31337',
-    # 'TEAM_TOKEN': 'token-BTC-cho',
+    # 'SYSTEM_HOST': '10.10.10.10', # thay bằng IP/host BTC cho 
+    # 'SYSTEM_PORT': '31337', # thay bằng port BTC cho  
+    # 'TEAM_TOKEN': 'token-BTC-cho', # nếu có token, nếu không thì bỏ dòng này
 
     # --- DẠNG HTTP (BTC cho URL) ---
     # 'SYSTEM_PROTOCOL': 'ructf_http',
-    # 'SYSTEM_URL': 'http://10.10.10.10/flags',
-    # 'SYSTEM_TOKEN': 'token-BTC-cho',
+    # 'SYSTEM_URL': 'http://10.10.10.10/flags', # thay bằng URL BTC cho
+    # 'SYSTEM_TOKEN': 'token-BTC-cho', # thay bằng token của team bạn
 
     # ============================================================
     # GIỚI HẠN SUBMIT — thường không cần đổi
@@ -50,7 +50,7 @@ CONFIG = {
     # ============================================================
     # MẬT KHẨU WEB UI — đổi theo ý mày
     # ============================================================
-    'SERVER_PASSWORD': os.getenv('SERVER_PASSWORD') or 'matkhau-cua-may',
+    'SERVER_PASSWORD': os.getenv('SERVER_PASSWORD') or '1234',
 
     'TIMEZONE': 'Asia/Ho_Chi_Minh',
 }
